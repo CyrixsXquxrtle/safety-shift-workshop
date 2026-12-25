@@ -1,6 +1,6 @@
 # Safety Shift: The Workshop Challenge
 
-Lokales Review-Paket eines kleinen Decentraland SDK7-Prototyps. **Es ist noch nicht gebaut, kompiliert, getestet, in Decentraland veröffentlicht oder auf GitHub veröffentlicht.** Dieses Paket ist nur zur Prüfung vorgesehen.
+Lokales Review-Paket eines kleinen Decentraland SDK7-Prototyps. **Der Quelltext ist öffentlich auf GitHub; die Szene selbst wurde noch nicht gebaut, in Creator Hub/Explorer geöffnet oder in Decentraland veröffentlicht.** Dieses Paket ist nur zur Prüfung vorgesehen.
 
 ## Inhalt und Grenzen
 
