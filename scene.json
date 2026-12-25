@@ -1,0 +1,52 @@
+{
+  "ecs7": true,
+  "runtimeVersion": "7",
+  "display": {
+    "title": "Safety Shift: Workshop-Puzzle (lokaler Prototyp)",
+    "description": "Abstraktes Klick-Puzzle. Fiktionale Unterhaltung, keine reale Arbeitsschutzunterweisung."
+  },
+  "owner": "",
+  "contact": {
+    "name": "",
+    "email": ""
+  },
+  "main": "bin/index.js",
+  "tags": [
+    "game"
+  ],
+  "scene": {
+    "parcels": [
+      "0,0"
+    ],
+    "base": "0,0"
+  },
+  "spawnPoints": [
+    {
+      "name": "start",
+      "default": true,
+      "position": {
+        "x": [
+          7,
+          9
+        ],
+        "y": [
+          0,
+          0
+        ],
+        "z": [
+          3,
+          4
+        ]
+      },
+      "cameraTarget": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      }
+    }
+  ],
+  "featureToggles": {
+    "voiceChat": "enabled",
+    "portableExperiences": "enabled"
+  }
+}

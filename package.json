@@ -1,0 +1,19 @@
+{
+  "name": "safety-shift-workshop-test-scene",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "description": "Unbuilt, untested, unpublished SDK7 prototype; no World/deployment target confirmed; 0,0 are placeholders; private=true blocks npm publishing only, not GitHub visibility.",
+  "scripts": {
+    "start": "sdk-commands start",
+    "build": "sdk-commands build"
+  },
+  "devDependencies": {
+    "@dcl/js-runtime": "7.36.0",
+    "@dcl/sdk": "7.36.0",
+    "@dcl/sdk-commands": "7.36.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
