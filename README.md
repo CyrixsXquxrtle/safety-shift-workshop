@@ -1,6 +1,6 @@
 # Safety Shift: The Workshop Challenge
 
-Lokales Review-Paket eines kleinen Decentraland SDK7-Prototyps. **Der Quelltext ist öffentlich auf GitHub; die Szene selbst wurde noch nicht gebaut, in Creator Hub/Explorer geöffnet oder in Decentraland veröffentlicht.** Dieses Paket ist nur zur Prüfung vorgesehen.
+Lokales Review-Paket eines kleinen Decentraland SDK7-Prototyps. **Der Quelltext ist öffentlich auf GitHub. Der SDK7-TypeScript-Build und die Typprüfung liefen lokal in einer temporären Kopie erfolgreich. Die Szene wurde weder in Creator Hub/Explorer als Vorschau geöffnet noch in Decentraland veröffentlicht.** Dieses Paket ist nur zur Prüfung vorgesehen.
 
 ## Inhalt und Grenzen
 
@@ -30,7 +30,7 @@ python3 -m json.tool scene.json >/dev/null
 python3 -m json.tool tsconfig.json >/dev/null
 ```
 
-Die lokal zu verwendende SDK-CLI-Version gibt in ihren Paketmetadaten Node.js `22.12.0` oder neuer an. Der Stand dieses Pakets ist nicht kompiliert oder getestet.
+Die lokal zu verwendende SDK-CLI-Version gibt in ihren Paketmetadaten Node.js `22.12.0` oder neuer an. Der SDK7-TypeScript-Build und die Typprüfung liefen lokal in einer temporären Kopie erfolgreich. Die Szene wurde weder in Creator Hub/Explorer als Vorschau geöffnet noch in Decentraland veröffentlicht.
 
 ## Decentraland-Ziel und Veröffentlichung
 
