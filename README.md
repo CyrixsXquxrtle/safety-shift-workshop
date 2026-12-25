@@ -16,6 +16,8 @@ Die verwendeten DCL-SDK-Pakete haben eigene Paketlizenzen; die Projektlizenz ers
 
 ## Build und npm
 
+The SDK7 TypeScript build and type checks passed locally in a temporary copy. No in-world preview or deployment has been completed.
+
 `package.json` hat `"private": true`. Das verhindert ein versehentliches `npm publish` dieses Pakets. **Es macht ein GitHub-Repository nicht privat** und verhindert nicht, dass der Code in einem öffentlichen Repository sichtbar ist. Die vorgesehenen npm-Skripte `build` und `start` dienen nur dem lokalen SDK-Build beziehungsweise der lokalen Vorschau; ein Deploy-Skript ist nicht enthalten.
 
 Die Szene ist mit `@dcl/sdk`, `@dcl/js-runtime` und `@dcl/sdk-commands` in Version `7.36.0` konfiguriert. Vor einer Installation der Abhängigkeiten beachten: Das offizielle `@dcl/sdk-commands`-Paket enthält ein Installationsskript, das `npx @dcl/sdk-commands get-context-files` ausführt. Decentraland kennzeichnet diesen Befehl als veraltet; er lädt einen nicht mehr gepflegten `/dclcontext`-Ordner herunter. Um diesen Download nicht unbemerkt auszulösen, wurden Abhängigkeiten nicht installiert und Build sowie Vorschau nicht ausgeführt. Vor einer späteren Installation muss dieses Verhalten ausdrücklich geprüft und entschieden werden.
